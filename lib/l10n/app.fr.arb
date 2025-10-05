@@ -1,0 +1,35 @@
+{
+    "@@locale": "fr",
+    "settings": "Paramètres",
+    "editProfile": "Modifier le profil",
+    "language": "Langue",
+    "notifications": "Notifications",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "about": "À propos",
+    "logout": "Déconnexion",
+    "@settings": {
+        "description": "Settings label"
+    },
+    "@editProfile": {
+        "description": "Edit Profile label"
+    },
+    "@language": {
+        "description": "Language label"
+    },
+    "@notifications": {
+        "description": "Notifications label"
+    },
+    "@privacy": {
+        "description": "Privacy label"
+    },
+    "@terms": {
+        "description": "Terms of Service label"
+    },
+    "@about": {
+        "description": "About label"
+    },
+    "@logout": {
+        "description": "Logout label"
+    }
+}

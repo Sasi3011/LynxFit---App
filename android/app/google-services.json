@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "91759853131",
+    "project_id": "fitness-app-b2939",
+    "storage_bucket": "fitness-app-b2939.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91759853131:android:812a196e684624dab0d7ce",
+        "android_client_info": {
+          "package_name": "com.example.fitness_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "91759853131-6obimppignttg7rkln662r7bklpsoa0n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5OaMgBEG9Axw3jil4t52LtxQlHoBhT8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "91759853131-6obimppignttg7rkln662r7bklpsoa0n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "91759853131-i8pmmukpl62bmhd5n8datmoko7fod63u.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fitnessApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91759853131:android:c04fbfeaa5e81c24b0d7ce",
+        "android_client_info": {
+          "package_name": "fitness.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "91759853131-6obimppignttg7rkln662r7bklpsoa0n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5OaMgBEG9Axw3jil4t52LtxQlHoBhT8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "91759853131-6obimppignttg7rkln662r7bklpsoa0n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "91759853131-i8pmmukpl62bmhd5n8datmoko7fod63u.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fitnessApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
